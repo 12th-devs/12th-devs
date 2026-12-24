@@ -3,7 +3,7 @@ Just a guy with way too much free time who really wants to learn JavaScript.
 Not much of a tech stack yet, but I’ve *vibecoded* and started way too many WIP projects.
 
 ## About Me  
-I’m an 13yr old guy and I really like browsers and web development.  
+I’m an 14yr old guy and I really like browsers and web development.  
 Sometimes I try to build things that probably shouldn't work... but they do (sometimes).
 
 ## Tech Stack  
